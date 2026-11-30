@@ -248,3 +248,12 @@ When testing the web interface on desktop:
 | `5` | Navigate to **Profile & Biometrics** |
 | `M` | Mute / Unmute Procedural Audio Synthesizer |
 | `Space` | Start / Pause Rest Interval Timer |
+
+## 👥 Team & Contributions
+
+| Team Member | Role | Key Responsibilities |
+| :--- | :--- | :--- |
+| Abhay Chourasia | **Project Lead & Core Architecture** | Designed overall system architecture, user profile onboarding (`Create new user account`), state management, and module integration across all tracking tabs. |
+| Mayank verma  | **UI/UX & Dashboard Frontend** | Built the responsive card-based dashboard (`Home`), navigation bar, custom visual badges, and interactive modal forms (`+ Log workout`, `+ Log meal`, `+ Log vitals`). |
+| Paras  | **Health & Biometrics Module** | Implemented data models and calculations for `Body Metrics` (BMI, Body Fat %, Waist-to-Hip Ratio), `Vitals & Biometrics` (HR, BP, SpO2, Glucose), and `Sleep` efficiency scoring. |
+| Arman  | **Activity, Nutrition & QA** | Developed the `Journal` workout logger, `Nutrition & Meals` macro tracker, `Cycle Tracking` phase predictor, input validation, and project documentation. |
